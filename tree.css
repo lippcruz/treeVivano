@@ -86,9 +86,12 @@ img { display: block; max-width: 100%; height: auto; }
 .top-sub {
   max-width: 21em;
   margin: 16px auto 0;
-  text-wrap: balance;
   font-size: 1rem;
 }
+
+/* no celular cada informação fica na sua linha; do tablet para cima, separadas pelo ponto */
+.top-sub .sep { display: none; }
+.top-sub .sub-line { display: block; }
 
 .arches {
   display: grid;
@@ -260,6 +263,8 @@ main {
 }
 
 @media (min-width: 600px) {
+  .top-sub { max-width: none; }
+  .top-sub .sep, .top-sub .sub-line { display: inline; }
   .top { padding-top: 64px; }
   .top-logo { width: 180px; }
   .top h1 { margin-top: 32px; font-size: 4rem; }
