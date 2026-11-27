@@ -90,6 +90,7 @@ img { display: block; max-width: 100%; height: auto; }
 }
 
 /* no celular cada informação fica na sua linha; do tablet para cima, separadas pelo ponto */
+.top-sub .nowrap { white-space: nowrap; }
 .top-sub .sep { display: none; }
 .top-sub .sub-line { display: block; }
 
