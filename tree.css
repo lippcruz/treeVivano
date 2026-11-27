@@ -84,8 +84,9 @@ img { display: block; max-width: 100%; height: auto; }
 }
 
 .top-sub {
-  max-width: 19em;
+  max-width: 21em;
   margin: 16px auto 0;
+  text-wrap: balance;
   font-size: 1rem;
 }
 
